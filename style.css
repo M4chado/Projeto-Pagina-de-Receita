@@ -1,0 +1,13 @@
+body {
+  background-image: url(assets/bg.jpg);
+  background-size: cover;  /* A propriedade cover faz com que a imagem de fundo cobre toda a tela e seja responsiva*/
+}
+
+#page {
+  box-sizing: border-box; /*Tira o padrão da caixa e para de somar os paddings */
+  width: 800px;
+  padding: 24px;
+  background-color: #F0E8C2;
+  border-radius: 24px;
+  margin: 48px auto;
+}
